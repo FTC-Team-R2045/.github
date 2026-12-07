@@ -1,9 +1,10 @@
 <!-- PROJECT LOGO -->
 
 <div align="center">
-  <img src="assets/R2045_logo.png" alt="R2045 Team Logo" width="80" height="80">
+  <img src="assets/R2045_logo.png" alt="R2045 Team Logo" width="120">
   
-  <h3 align="center">R2045 #19829</h3>
+  <h2>R2045 #19829</h2>
+  
   <p>
     We believe that knowledge and experience should not be lost when a competition season comes to an end.
   </p>
@@ -18,6 +19,9 @@
   <a href="https://www.instagram.com/teamr2045">
   <img src="https://img.shields.io/badge/FOLLOW US%20-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us"></a>
 </p>
+
+<p align="center">
+  <a href="#behind-r2045">About</a> ·   <a href="#why-we-build">Mission</a> ·   <a href="#whats-inside">Resources</a> ·   <a href="#what-we-stand-for">Principles</a> ·   <a href="#take-a-look-around">Explore</a> </p>
 
 ---
 
