@@ -1,9 +1,9 @@
 <!-- PROJECT LOGO -->
 
 <div align="center">
-  <img src="assets/R2045_logo.png" alt="R2045 Team Logo" width="120">
+  <img src="assets/R2045_logo.png" alt="R2045 Team Logo" width="80" height="80">
   
-  <h2>R2045 #19829</h2>
+  <h3>R2045 #19829</h3>
   
   <p>
     We believe that knowledge and experience should not be lost when a competition season comes to an end.
@@ -21,7 +21,10 @@
 </p>
 
 <p align="center">
-  <a href="#behind-r2045">About</a> ·   <a href="#why-we-build">Mission</a> ·   <a href="#whats-inside">Resources</a> ·   <a href="#what-we-stand-for">Principles</a> ·   <a href="#take-a-look-around">Explore</a> </p>
+  <a href="#so-what-exactly-is-this">About</a> ·
+  <a href="#what-youll-find-here">Resources</a> ·
+  <a href="#what-we-stand-for">Principles</a>
+</p>
 
 ---
 
@@ -35,9 +38,19 @@ Our goal is to preserve what we have learned, document what we have developed, a
 
 ## What You'll Find Here
 
-- Robot Software — Source code and software implementations from our robotics projects.
-- Programming Resources — Code examples, tutorials, and useful references.
-- Technical Documentation — Guides, explanations, and records of our engineering work.
-- Season Archives — Organized projects and resources from previous and ongoing competition seasons.
+- **Robot Software** - Source code and software implementations from our robotics projects.
+- **Programming Resources** - Code examples, tutorials, and useful references.
+- **Technical Documentation** - Guides, explanations, and records of our engineering work.
+- **Season Archives** - Organized projects and resources from previous and ongoing competition seasons.
 
+## What We Stand For
+
+We aim to maintain an environment built on a few simple principles:
+
+- **Knowledge Preservation** - Keeping valuable experience and technical knowledge accessible.
+- **Continuous Learning** - Learning from previous implementations and improving upon them.
+- **Collaboration** - Sharing ideas, resources, and experience through collective development.
+- **Documentation** - Making our work understandable and useful beyond its original creators. For instance, new members.
+
+As R2045 grows, new projects and resources will be added to expand this collection.
 
