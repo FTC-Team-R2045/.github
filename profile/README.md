@@ -1,14 +1,13 @@
 <!-- PROJECT LOGO -->
 
-<p align="center">        
-  <img src="assets/R2045_logo.png" alt="R2045 Team Logo" width="80" height="80">   
-</p>
-
-<h3 align="center">R2045 #19829</h3>
-
-<p align="center">        
-  We believe that knowledge and experience should not be lost when a competition season comes to an end.
-</p>
+<div align="center">
+  <img src="assets/R2045_logo.png" alt="R2045 Team Logo" width="80" height="80">
+  
+  <h3 align="center">R2045 #19829</h3>
+  <p>
+    We believe that knowledge and experience should not be lost when a competition season comes to an end.
+  </p>
+</div>
 
 <!-- SOCIAL MEDIA -->
 <p align="center">
@@ -20,11 +19,21 @@
   <img src="https://img.shields.io/badge/FOLLOW US%20-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Follow Us"></a>
 </p>
 
-# **About The Organization**
-This organization serves as a central hub for our software, programming resources, and technical documentation. It brings together the work, experience, and knowledge developed throughout our engineering journey.
+---
+
+## So what exactly is this??
+
+This organization serves as a central hub for our software, programming resources, and technical documentation. It brings together the work, experience, and knowledge developed throughout our journey.
 
 We believe that knowledge and experience should not be lost when a competition season comes to an end.
 
 Our goal is to preserve what we have learned, document what we have developed, and make our technical resources accessible to current and future generations of programmers and engineers.
+
+## What You'll Find Here
+
+- Robot Software — Source code and software implementations from our robotics projects.
+- Programming Resources — Code examples, tutorials, and useful references.
+- Technical Documentation — Guides, explanations, and records of our engineering work.
+- Season Archives — Organized projects and resources from previous and ongoing competition seasons.
 
 
