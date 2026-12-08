@@ -32,8 +32,6 @@
 
 This organization serves as a central hub for our software, programming resources, and technical documentation. It brings together the work, experience, and knowledge developed throughout our journey.
 
-We believe that knowledge and experience should not be lost when a competition season comes to an end.
-
 Our goal is to preserve what we have learned, document what we have developed, and make our technical resources accessible to current and future generations of programmers and engineers.
 
 ## What You'll Find Here
