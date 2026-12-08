@@ -6,7 +6,7 @@
   <h3>R2045 #19829</h3>
   
   <p>
-    We believe that knowledge and experience should not be lost when a competition season comes to an end.
+    <strong>We believe that knowledge and experience should not be lost when a competition season comes to an end.</strong>
   </p>
 </div>
 
